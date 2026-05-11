@@ -1,0 +1,140 @@
+ 1. Decide Project Idea
+
+Choose what you want to build:
+
+* Personal Portfolio Website
+* Blog Website
+* To-Do List App
+* Weather App
+* Restaurant Website
+* E-commerce UI
+
+ 2. Plan Your Website
+
+Before coding, decide:
+
+* Pages (Home, About, Contact)
+* Features
+* Colors & design theme
+* Mobile responsiveness
+
+3. Setup Development Environment
+
+Install these tools:
+
+* Code Editor →
+  [Visual Studio Code Official Website](https://code.visualstudio.com?utm_source=chatgpt.com)
+* Browser → Chrome / Edge
+* Version Control →
+  [Git Official Website](https://git-scm.com?utm_source=chatgpt.com)
+* Repository Hosting →
+  [GitHub Official Website](https://github.com?utm_source=chatgpt.com)
+
+(Optional for backend)
+
+* [Node.js Official Website](https://nodejs.org?utm_source=chatgpt.com)
+4. Create Project Folder
+
+Example structure:
+
+```
+my-project/
+│
+├── index.html
+├── style.css
+├── script.js
+└── images/
+ Build Frontend (Core Web Development)
+
+HTML — Structure
+
+Create layout:
+
+* Navbar
+* Sections
+* Forms
+* Buttons
+
+ CSS — Styling
+
+Add:
+
+* Colors
+* Animations
+* Responsive design
+* Flexbox / Grid
+
+ JavaScript — Functionality
+
+Add:
+
+* Click events
+* Form validation
+* API fetching
+* Interactive UI
+
+ 6. Make Website Responsive
+
+Use:
+
+* Media Queries
+* Flexbox
+* CSS Grid
+
+Test on:
+
+* Laptop
+* Tablet
+* Mobile
+
+ 7. Add Advanced Features (Optional)
+
+Examples:
+
+* Dark Mode 🌙
+* Animations
+* API integration
+* Login system
+* Local storage
+
+ 8. Test Your Website
+
+Check:
+
+* Buttons working
+* No console errors
+* Proper alignment
+* Mobile view
+
+Open browser → **Inspect → Console**
+
+ 9. Upload Project to GitHub
+
+Commands:
+
+```bash
+git init
+git add .
+git commit -m "First web project"
+git branch -M main
+git remote add origin <repo-link>
+git push -u origin main
+```
+10. Deploy Website (Make it Live )
+
+Free deployment:
+
+* [GitHub Pages Guide](https://pages.github.com?utm_source=chatgpt.com)
+* [Netlify Official Website](https://www.netlify.com?utm_source=chatgpt.com)
+* [Vercel Official Website](https://vercel.com?utm_source=chatgpt.com)
+
+ 11. Add README for GitHub
+
+Include:
+
+* Project description
+* Features
+* Screenshots
+* Live link
+* Tech stack
+
