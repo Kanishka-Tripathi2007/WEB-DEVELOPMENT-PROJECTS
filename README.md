@@ -5,4 +5,4 @@ This repository contains a collection of my web development projects created whi
 
 The goal of this repository is to continuously improve my frontend development skills by building practical projects rather than only studying theory. I focus on writing simple, readable code and creating designs that are user-friendly and visually appealing. The projects included here range from small beginner applications to more creative website designs, and I plan to keep updating this repository as I learn new technologies and concepts.
 
-These projects help me strengthen my problem-solving ability, enhance my understanding of web technologies, and build a strong development portfolio. This repository reflects my learning journey, consistency, and interest in web development.
+These projects help me strengthen my problem-solving ability, enhance my understanding of web technologies, and build a strong development portfolio. This repository reflects my learning journey, consistency, and interest in web development .
